@@ -11,7 +11,6 @@
   --color-shadow: 0 0 8px rgb(0 0 0 / 10%);
   --color-title: #444;
   --color-text: #222;
-  --color-hover: #565;
 }
 
 *, *::before, *::after {
@@ -28,6 +27,7 @@ body {
 a {
   color: inherit;
   -webkit-tap-highlight-color: transparent;
+  text-decoration-line: none;
 }
 
 ul {

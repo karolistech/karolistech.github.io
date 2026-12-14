@@ -149,7 +149,6 @@
 
 .experiment__link {
   float: left;
-  text-underline-offset: 4px;
 }
 
 .experiment__description {
@@ -178,6 +177,7 @@
 
 @media (hover: hover) and (pointer: fine) {
   .experiment__link:hover {
-    color: var(--color-hover);
+    text-decoration-line: underline;
+    text-underline-offset: 4px;
   }
 }

@@ -27,25 +27,27 @@ export const technologies: Technology[] = [
   { name: "Node.js", icon: "nodejs" },
   { name: "Express.js", icon: "expressjs" },
   { name: "PostgreSQL", icon: "postgresql" },
+  { name: "Vitest", icon: "vitest" },
   { name: "Playwright", icon: "playwright" },
+  { name: "Postman", icon: "postman" },
   { name: "Claude", icon: "claude" }
 ];
 
 export const projects: Project[] = [
-  {
-    name: "Memory Game",
-    description: "A Pokémon memory game with three difficulty levels, high scores, and collectible cards",
-    image: getImage("memory-game"),
-    github: "https://github.com/karolistech/memory-game",
-    demo: "https://karolistech.github.io/memory-game/"
-  },
-
   {
     name: "Resume Builder",
     description: "A resume builder with flexible customization and live preview",
     image: getImage("resume-builder"),
     github: "https://github.com/karolistech/resume-builder",
     demo: "https://karolistech.github.io/resume-builder/"
+  },
+
+  {
+    name: "Memory Game",
+    description: "A Pokémon memory game with three difficulty levels, high scores, and collectible cards",
+    image: getImage("memory-game"),
+    github: "https://github.com/karolistech/memory-game",
+    demo: "https://karolistech.github.io/memory-game/"
   },
 
   {
@@ -75,8 +77,20 @@ export const projects: Project[] = [
 
 export const experiments: Experiment[] = [
   {
+    name: "Mini Message Board",
+    description: "A small public board for short messages",
+    demo: "https://karolistech.github.io/mini-message-board/"
+  },
+
+  {
     name: "Calculator",
     description: "A basic arithmetic calculator",
     demo: "https://karolistech.github.io/calculator/"
+  },
+
+  {
+    name: "Planet Facts",
+    description: "A quick reference table of planetary data",
+    demo: "https://karolistech.github.io/planet-facts/"
   }
 ];
